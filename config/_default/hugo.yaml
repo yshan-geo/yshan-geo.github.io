@@ -6,7 +6,7 @@
 # Website name
 title: Dr. Yi Shan-Geo
 # Website URL
-baseURL: 'https://example.com/'
+baseURL: 'https://yshan-geo.github.io/'
 
 ############################
 ## LANGUAGE
@@ -54,3 +54,4 @@ security:
   _merge: deep
 sitemap:
   _merge: deep
+
