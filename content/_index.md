@@ -27,17 +27,6 @@ sections:
           position: center
           parallax: false
   - block: markdown
-    id: profile-links
-    content:
-      text: |-
-        ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=yshan-geo.github.io)
-
-        [Download CV](/uploads/resume.pdf) · [广州大学学院主页](https://tm.gzhu.edu.cn/info/1061/4012.htm)
-    design:
-      columns: '1'
-      spacing:
-        padding: [0, 0, 0, 0]
-  - block: markdown
     id: research
     content:
       title: Research
