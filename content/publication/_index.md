@@ -1,4 +1,11 @@
 ---
+title: Publications
+cms_exclude: true
+view: citation
+banner:
+  caption: ''
+  image: ''
+---
 
 ## Additional journal articles identified from ORCID
 
@@ -17,14 +24,3 @@ The following records are being integrated into the chronological publication li
 - Yi Shan, Jie Cui, Haitao Wen, Shuman Yu, Yadong Li (2022). [Analysis of dynamic properties and transitional failure of clay–sand mixture in fine-grained soil based on mineral composition](https://doi.org/10.1016/j.enggeo.2021.106464). *Engineering Geology*, 296, 106464.
 - Yi Shan, Junling Liang, Huawei Tong, Jie Yuan, Jitong Zhao (2022). [Effect of different fibers on small-strain dynamic properties of microbially induced calcite precipitation–fiber combined reinforced calcareous sand](https://doi.org/10.1016/j.conbuildmat.2022.126343). *Construction and Building Materials*, 322, 126343.
 - Yi Shan, Xiqun Ke (2021). [Reexamination of collapse failure of fine-grained soils and characteristics of related soil indexes](https://doi.org/10.1007/s12665-021-09678-4). *Environmental Earth Sciences*, 80(11), 402.
-title: Publications
-cms_exclude: true
-
-# View.
-view: citation
-
-# Optional header image (relative to `static/media/` folder).
-banner:
-  caption: ''
-  image: ''
----
