@@ -105,4 +105,16 @@ work:
 
 ## About Me
 
-Yi Shan is an associate professor and master's supervisor at Guangzhou University. He studies soil dynamics, biological and low-carbon ground improvement, site-specific ground motion, and seismic resilience of underground structures. He has led national and provincial research projects and published more than 80 academic papers.
+**Yi Shan** is an associate professor at the School of Civil and Transportation Engineering, Guangzhou University. His research interests include (1) the dynamic properties of soils and sustainable ground improvement and (2) site seismic response and seismic design of underground structures. He has presided over seven projects funded by the National Natural Science Foundation of China (NSFC) and other provincial and ministerial programs and has participated in more than ten others. He has published more than 40 papers as first or corresponding author and received the Second Prize of the Guangdong Province Science and Technology Progress Award.
+
+![Visitors](https://visitor-badge.laobi.icu/badge?page_id=yshan-geo.github.io)
+
+[Download CV](/uploads/resume.pdf) · [广州大学学院主页](https://tm.gzhu.edu.cn/info/1061/4012.htm)
+
+### Work Experience
+
+- **Postdoctoral fellow**, School of Architecture, South China University of Technology (2018–2020)
+- **Postdoctoral fellow**, School of Civil Engineering, Guangzhou University (2020–2022)
+- **Visiting fellow**, Department of Geosciences, University of Padova, Italy (2021–2022)
+- **Visiting scholar**, Department of Hydraulic Engineering, School of Civil and Hydraulic Engineering, Tsinghua University (March–August 2026)
+- **Associate Professor**, School of Civil Engineering and Transportation, Guangzhou University (2023–present)
