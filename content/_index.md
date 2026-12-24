@@ -58,9 +58,9 @@ sections:
 
         ### 2026
 
-        [1] [Haowei Yang†, Jie Cui, Yadong Li\*, Pengfei Dang, Yi Shan\*. Parametric study on topographic amplification effect of soil slope under the coupling of soil nonlinearity and oblique incidence. Acta Geotechnica, 2026 (In Press).](https://doi.org/10.1007/s11440-026-03008-3)
+        [1] [Haowei Yang†, Jie Cui, Yadong Li\*, Pengfei Dang, Yi Shan\*. Parametric study on topographic amplification effect of soil slope under the coupling of soil nonlinearity and oblique incidence. Acta Geotechnica, 2026.](https://doi.org/10.1007/s11440-026-03008-3)
 
-        [2] [Yangpan Fu†, Huawei Tong, Jie Yuan\*, Jie Cui, Yi Shan\*. Prediction of interparticle parameters of MICP-treated calcareous sand based on the CNN-BiLSTM-attention and XGBoost hybrid models. Journal of Rock Mechanics and Geotechnical Engineering, 2026. (In Press)](https://doi.org/10.1016/j.jrmge.2025.10.001)
+        [2] [Yangpan Fu†, Huawei Tong, Jie Yuan\*, Jie Cui, Yi Shan\*. Prediction of interparticle parameters of MICP-treated calcareous sand based on the CNN-BiLSTM-attention and XGBoost hybrid models. Journal of Rock Mechanics and Geotechnical Engineering, 2025.](https://doi.org/10.1016/j.jrmge.2025.10.001)
 
         [3] [Wenbo Wang†, Jie Cui, Yadong Li\*, Hongwei Wang, Xubin Zhang, Yi Shan\*. One-dimensional nonlinear site response in deep soil deposits: A modified Hybrid–Hyperbolic model and prediction-bias analysis. Soil Dynamics and Earthquake Engineering, 2026, 204: 110194.](https://doi.org/10.1016/j.soildyn.2025.110194)
 
