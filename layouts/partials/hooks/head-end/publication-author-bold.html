@@ -1,0 +1,25 @@
+{{ if eq .Section "publication" }}
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  const root = document.querySelector('main') || document.body;
+  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+  const nodes = [];
+  while (walker.nextNode()) nodes.push(walker.currentNode);
+  nodes.forEach(function (node) {
+    if (!/Yi Shan|单毅/.test(node.nodeValue)) return;
+    const frag = document.createDocumentFragment();
+    const parts = node.nodeValue.split(/(Yi Shan|单毅)/g);
+    parts.forEach(function (part) {
+      if (part === 'Yi Shan' || part === '单毅') {
+        const strong = document.createElement('strong');
+        strong.textContent = part;
+        frag.appendChild(strong);
+      } else {
+        frag.appendChild(document.createTextNode(part));
+      }
+    });
+    node.parentNode.replaceChild(frag, node);
+  });
+});
+</script>
+{{ end }}
