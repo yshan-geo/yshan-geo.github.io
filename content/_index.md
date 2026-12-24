@@ -14,10 +14,6 @@ sections:
       # Choose a user profile to display (a folder name within `content/authors/`)
       username: admin
       text: ""
-      # Show a call-to-action button under your biography? (optional)
-      button:
-        text: Download CV
-        url: uploads/resume.pdf
     design:
       css_class: dark
       background:
@@ -34,7 +30,9 @@ sections:
     id: profile-links
     content:
       text: |-
-        [Download CV](/uploads/resume.pdf) · [Guangzhou University faculty page](https://tm.gzhu.edu.cn/info/1061/4012.htm)
+        Email: [yshan@gzhu.edu.cn](mailto:yshan@gzhu.edu.cn) · ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=yshan-geo.github.io)
+
+        [Download CV](/uploads/resume.pdf) · [广州大学学院主页](https://tm.gzhu.edu.cn/info/1061/4012.htm)
     design:
       columns: '1'
       spacing:
