@@ -1,10 +1,10 @@
 ---
-title: Research Projects
+title: Research Project
 type: landing
 sections:
   - block: markdown
     content:
-      title: Research Projects
+      title: Research Project
       text: |-
         - National Natural Science Foundation of China (Grant No.52478332): Mechanism of enzyme-induced calcium carbonate precipitation for liquefaction resistance reinforcement and seismic stability evaluation in saturated cohesive sand, 2025-2028, CNY 480,000 (PI).
         
