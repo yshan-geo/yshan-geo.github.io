@@ -9,7 +9,7 @@ main:
     url: /#research
     weight: 20
   - name: Publication
-    url: /#papers
+    url: /publication/
     weight: 30
   - name: Project
     url: /projects/
