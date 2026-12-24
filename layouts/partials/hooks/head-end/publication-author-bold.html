@@ -1,4 +1,10 @@
 {{ if eq .Section "publication" }}
+{{ if .IsSection }}
+<style>
+/* The complete journal and conference lists are rendered from the section content. */
+.page-body > .flex.flex-col.items-center { display: none; }
+</style>
+{{ end }}
 <script>
 document.addEventListener('DOMContentLoaded', function () {
   const root = document.querySelector('main') || document.body;
