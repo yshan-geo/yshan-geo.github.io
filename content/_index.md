@@ -65,13 +65,13 @@ sections:
 
         [2] [Yangpan Fu†, Huawei Tong, Jie Yuan\*, Jie Cui, Yi Shan\*. Prediction of interparticle parameters of MICP-treated calcareous sand based on the CNN-BiLSTM-attention and XGBoost hybrid models. Journal of Rock Mechanics and Geotechnical Engineering, 2025.](https://doi.org/10.1016/j.jrmge.2025.10.001)
 
-        [3] [Wenbo Wang†, Jie Cui, Yadong Li\*, Hongwei Wang, Xubin Zhang, Yi Shan\*. One-dimensional nonlinear site response in deep soil deposits: A modified Hybrid–Hyperbolic model and prediction-bias analysis. Soil Dynamics and Earthquake Engineering, 2026, 204: 110194.](https://doi.org/10.1016/j.soildyn.2025.110194)
+        [3] [Wenbo Wang†, Jie Cui, Yadong Li\*, Hongwei Wang, Xubin Zhang, Yi Shan\*. One-dimensional nonlinear site response in deep soil deposits: A modified Hybrid–Hyperbolic model and prediction-bias analysis. Soil Dynamics and Earthquake Engineering, 2026, 204: 110194.](https://doi.org/10.1016/j.soildyn.2026.110194)
 
         [4] [Ziye Liufu†, Jie Cui, Jie Yuan\*, Huawei Tong, Dianta Guo, Yi Shan\*. Carbon-efficient stabilization of sands using a novel biocomposite treatment for shear strength improvement. Transportation Geotechnics, 2026, 56: 101759.](https://doi.org/10.1016/j.trgeo.2025.101759)
 
         ### 2025
 
-        [5] [Jitong Zhao†, Huawei Tong\*, Jie Yuan, Shihua Liang, Jie Cui, Yi Shan\*. Drained behavior of microbially induced calcium carbonate precipitated calcareous sand under true triaxial conditions. Construction and Building Materials, 2025, 490: 142546.](https://doi.org/10.1007/s10064-025-04083-8)
+        [5] [Jitong Zhao†, Huawei Tong\*, Jie Yuan, Shihua Liang, Jie Cui, Yi Shan\*. Drained behavior of microbially induced calcium carbonate precipitated calcareous sand under true triaxial conditions. Construction and Building Materials, 2025, 490: 142546.](https://doi.org/10.1016/j.conbuildmat.2025.142546)
 
         [6] [Yi Shan, Junjie Lai, Chunshan Yang, Yadong Li\*, Lixin Wei, Jie Cui. Study on axial tensile stiffness and failure factors of semi-rigid joints in immersed tunnels. Urban Resilience and Earthquake Engineering, 2025: 2527081.](https://doi.org/10.1080/30656680.2025.2527081)
 
