@@ -2,6 +2,9 @@ main:
   - name: Bio
     url: /
     weight: 10
+  - name: People
+    url: /people/
+    weight: 15
   - name: Research
     url: /#research
     weight: 20
@@ -20,3 +23,6 @@ main:
   - name: Service
     url: /service/
     weight: 43
+  - name: Tools
+    url: /tools/
+    weight: 44
