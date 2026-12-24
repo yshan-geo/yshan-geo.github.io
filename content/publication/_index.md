@@ -7,31 +7,43 @@ banner:
   image: ''
 ---
 
+\* Corresponding author. † Student supervised by **Yi Shan**.
+
 ## Journal Articles
 
-\* Corresponding author. † Student supervised by Yi Shan.
+### 2027
 
-[70] Yadong Li, Pengfei Zheng, Zefu Li, Junyi Li, Jie Cui, **Yi Shan** (2027). *[Mechanical performance and failure-mitigation mechanism of a steel–rubber–aluminium-alloy-bar functional lining segment for fault-crossing shield tunnels](https://doi.org/10.1016/j.tws.2026.115855)*. Thin-Walled Structures, 232, 115855.
+[72] Yadong Li, Pengfei Zheng, Zefu Li, Junyi Li, Jie Cui, **Yi Shan** (2027). *[Mechanical performance and failure-mitigation mechanism of a steel–rubber–aluminium-alloy-bar functional lining segment for fault-crossing shield tunnels](https://doi.org/10.1016/j.tws.2026.115855)*. Thin-Walled Structures, 232, 115855.
 
-[69] **Yi Shan**, Zhaoqiang Chen, Chunshan Yang, Yadong Li, Jie Cui, Rui Wang (2027). *[Energy-based assessment of liquefaction and reliquefaction resistance of gravel–clay mixtures in transportation fills](https://doi.org/10.1016/j.trgeo.2026.102540)*. Transportation Geotechnics, 68, 102540.
+[71] **Yi Shan**, Zhaoqiang Chen, Chunshan Yang, Yadong Li, Jie Cui, Rui Wang (2027). *[Energy-based assessment of liquefaction and reliquefaction resistance of gravel–clay mixtures in transportation fills](https://doi.org/10.1016/j.trgeo.2026.102540)*. Transportation Geotechnics, 68, 102540.
 
-[68] Haowei Yang†, Jie Cui, Yadong Li\*, Pengfei Dang, **Yi Shan**\* (2026). *[Parametric study on topographic amplification effect of soil slope under the coupling of soil nonlinearity and oblique incidence](https://doi.org/10.1007/s11440-026-03008-3)*. Acta Geotechnica.
 
-[67] Wenbo Wang†, Jie Cui, Yadong Li\*, Hongwei Wang, Xubin Zhang, **Yi Shan**\* (2026). *[One-dimensional nonlinear site response in deep soil deposits: A modified Hybrid–Hyperbolic model and prediction-bias analysis](https://doi.org/10.1016/j.soildyn.2026.110194)*. Soil Dynamics and Earthquake Engineering, 204, 110194.
+### 2026
 
-[66] **Yi Shan**, Ziye Liufu, Yuanyuan Li, Jie Yuan\*, Huawei Tong, Jie Cui (2026). *[Liquefaction resistance of MICP-treated calcareous sand with different particle size and gradation](https://doi.org/10.1016/j.bgtech.2025.100181)*. Biogeotechnics, 4(3), 100181.
+[70] Haowei Yang†, Jie Cui, Yadong Li\*, Pengfei Dang, **Yi Shan**\* (2026). *[Parametric study on topographic amplification effect of soil slope under the coupling of soil nonlinearity and oblique incidence](https://doi.org/10.1007/s11440-026-03008-3)*. Acta Geotechnica.
 
-[65] Ziye Liufu†, Jie Cui, Jie Yuan\*, Huawei Tong, Dianta Guo, **Yi Shan**\* (2026). *[Carbon-efficient stabilization of sands using a novel biocomposite treatment for shear strength improvement](https://doi.org/10.1016/j.trgeo.2025.101759)*. Transportation Geotechnics, 56, 101759.
+[69] Wenbo Wang†, Jie Cui, Yadong Li\*, Hongwei Wang, Xubin Zhang, **Yi Shan**\* (2026). *[One-dimensional nonlinear site response in deep soil deposits: A modified Hybrid–Hyperbolic model and prediction-bias analysis](https://doi.org/10.1016/j.soildyn.2026.110194)*. Soil Dynamics and Earthquake Engineering, 204, 110194.
 
-[64] Junsheng Chen, Junyu Wu, Lingfeng Guo\*, **Yi Shan**, Michael Beer (2026). *[Preserving the microstructural fabric integrity of sand: A non-invasive gelatin-based hydrogel stabilization method](https://doi.org/10.1016/j.powtec.2025.121891)*. Powder Technology, 469, 121891.
+[68] **Yi Shan**, Ziye Liufu, Yuanyuan Li, Jie Yuan\*, Huawei Tong, Jie Cui (2026). *[Liquefaction resistance of MICP-treated calcareous sand with different particle size and gradation](https://doi.org/10.1016/j.bgtech.2025.100181)*. Biogeotechnics, 4(3), 100181.
 
-[63] Shuai Yuan†, **Yi Shan**\*, Zhirong Lu, He’an Xie, Yadong Li\*, Jie Cui (2026). *[Analysis of Microscopic Characteristics of Marine Clay Under Salinity Influence: ESEM, Zeta Potential and DLS Tests](https://doi.org/10.3390/jmse14070607)*. Journal of Marine Science and Engineering, 14(7), 607.
+[67] Ziye Liufu†, Jie Cui, Jie Yuan\*, Huawei Tong, Dianta Guo, **Yi Shan**\* (2026). *[Carbon-efficient stabilization of sands using a novel biocomposite treatment for shear strength improvement](https://doi.org/10.1016/j.trgeo.2025.101759)*. Transportation Geotechnics, 56, 101759.
 
-[62] Xuechang Cheng, Xin Peng, Xinlong Li, Bangchao Zhang, Junyi Zhang, **Yi Shan**\* (2026). *[Large-Sample Data-Driven Prediction of VSM Shaft Structural Responses: A Case Study on Guangzhou–Huadu Intercity Railway Shield Shaft](https://doi.org/10.3390/buildings16081605)*. Buildings, 16(8), 1605.
+[66] Junsheng Chen, Junyu Wu, Lingfeng Guo\*, **Yi Shan**, Michael Beer (2026). *[Preserving the microstructural fabric integrity of sand: A non-invasive gelatin-based hydrogel stabilization method](https://doi.org/10.1016/j.powtec.2025.121891)*. Powder Technology, 469, 121891.
 
-[61] **Yi Shan**, Shuai Yuan, Zhirong Lu, Yaowu Zhang, Yadong Li\*, Jie Cui (2026). *[Oscillatory rheological properties and particle aggregation of marine clay with different pore-water salinities](https://doi.org/10.1139/cgj-2026-0041)*. Canadian Geotechnical Journal, 63, 1–22.
+[65] Shuai Yuan†, **Yi Shan**\*, Zhirong Lu, He’an Xie, Yadong Li\*, Jie Cui (2026). *[Analysis of Microscopic Characteristics of Marine Clay Under Salinity Influence: ESEM, Zeta Potential and DLS Tests](https://doi.org/10.3390/jmse14070607)*. Journal of Marine Science and Engineering, 14(7), 607.
 
-[60] Zefu Li†, Yadong Li, Shuyu Nie, Zikang Pang, Jie Cui, **Yi Shan**\* (2026). *[Hydro-Mechanical Coupling Analysis of Field Pumping Test in Granite Residual Soil Site](https://doi.org/10.3390/buildings16050993)*. Buildings, 16(5), 993.
+[64] Xuechang Cheng, Xin Peng, Xinlong Li, Bangchao Zhang, Junyi Zhang, **Yi Shan**\* (2026). *[Large-Sample Data-Driven Prediction of VSM Shaft Structural Responses: A Case Study on Guangzhou–Huadu Intercity Railway Shield Shaft](https://doi.org/10.3390/buildings16081605)*. Buildings, 16(8), 1605.
+
+[63] **Yi Shan**, Shuai Yuan, Zhirong Lu, Yaowu Zhang, Yadong Li\*, Jie Cui (2026). *[Oscillatory rheological properties and particle aggregation of marine clay with different pore-water salinities](https://doi.org/10.1139/cgj-2026-0041)*. Canadian Geotechnical Journal, 63, 1–22.
+
+[62] Zefu Li†, Yadong Li, Shuyu Nie, Zikang Pang, Jie Cui, **Yi Shan**\* (2026). *[Hydro-Mechanical Coupling Analysis of Field Pumping Test in Granite Residual Soil Site](https://doi.org/10.3390/buildings16050993)*. Buildings, 16(5), 993.
+
+
+### 2025
+
+[61] Yafei Xu, Lingfeng Guo\*, Danqing Song, **Yi Shan**, Xiaoli Liu (2025). *[A multiscale generative adversarial network approach for generating porous media with structural morphology](https://doi.org/10.1007/s00477-025-03044-7)*. Stochastic Environmental Research and Risk Assessment, 39(9), 3957–3977.
+
+[60] Kezheng Yang, **Yi Shan**, Jie Cui, Yadong Li\*, Wenbo Wang, Yizhao Wang (2025). *[Static and dynamic behaviors of clay solidified with cement, lime, and fly ash](https://doi.org/10.1007/s11204-025-10087-z)*. Soil Mechanics and Foundation Engineering, 62(5), 506–514.
 
 [59] Jitong Zhao†, Huawei Tong\*, Jie Yuan, Shihua Liang, Jie Cui, **Yi Shan**\* (2025). *[Drained behavior of microbially induced calcium carbonate precipitated calcareous sand under true triaxial conditions](https://doi.org/10.1016/j.conbuildmat.2025.142546)*. Construction and Building Materials, 490, 142546.
 
@@ -69,6 +81,9 @@ banner:
 
 [42] Yuxin Wang†, Deluan Feng, Jie Cui, **Yi Shan**, Yadong Li, Jie Wang, Shihua Liang\* (2025). *[Comparative experimental study on the effect of particle size and fiber reinforcement on microbially induced calcium carbonate precipitation (MICP) treatment of construction and demolition waste (CDW) and river sand](https://doi.org/10.1016/j.conbuildmat.2025.144843)*. Construction and Building Materials, 505, 144843.
 
+
+### 2024
+
 [41] **Yi Shan**, Zhentong Huang, Jie Cui\*, Jie Yuan, Yadong Li, Zhipeng Su (2024). *[Effect of fine content on cyclic strength development of sand-clay mixtures under cyclic loading: a process evaluation using energy method](https://doi.org/10.1061/ijgnai.gmeng-9502)*. International Journal of Geomechanics, 24(11), 04024261.
 
 [40] Jianfeng Li†, **Yi Shan**\*, Pengpeng Ni, Jie Cui, Yadong Li, Jinwen Zhou (2024). *[Mechanics, durability, and microstructure analysis of marine soil stabilized by an eco-friendly calcium carbide residue-activated coal gangue geopolymer](https://doi.org/10.1016/j.cscm.2023.e02687)*. Case Studies in Construction Materials, 20, e02687.
@@ -80,6 +95,9 @@ banner:
 [37] **Yi Shan**, Zhirong Lu, Jie Cui, Wei Li, Yadong Li\*, Weixiang Sun\* (2024). *[Rheological study of the effect of clay mineral composition on non-linear viscoelasticity](https://doi.org/10.1016/j.clay.2023.107229)*. Applied Clay Science, 249, 107229.
 
 [36] Yizhao Wang, Ruiling Jia, Yadong Li, Kezheng Yang, Jie Cui, **Yi Shan**\* (2024). *[Study on the mechanical properties and microscopic evolution mechanisms of weathered granite soil](https://doi.org/10.1038/s41598-024-75092-y)*. Scientific Reports, 14, 24388.
+
+
+### 2023
 
 [35] Chenglong Jiao\*, Yizhao Wang, **Yi Shan**, Peifeng He, Junlin He (2023). *[Quantifying the effect of a retrogressive thaw slump on soil freeze–thaw erosion in permafrost regions on the Qinghai–Tibet Plateau, China](https://doi.org/10.1002/ldr.4631)*. Land Degradation and Development, 34(9), 2573–2588.
 
@@ -95,7 +113,7 @@ banner:
 
 [29] Meng Xiao†, Jie Cui\*, Ya-Dong Li, **Yi Shan**, Xing Wang (2023). *[Propagation and attenuation characteristics of Rayleigh waves in the irregular bottom of the ocean in porous half-spaces](https://doi.org/10.1080/17455030.2021.1873456)*. Waves in Random and Complex Media, 33(1), 27–48.
 
-[28] Meng Xiao†, Jie Cui, Yadong Li, Jie Jiang, **Yi Shan**, Duhee Park (2023). *[Analysis on Propagation Characteristics of Rayleigh Waves in Ocean Sites and Their Influence Parameters; [海 洋 场 地 Rayleigh 波 传 播 特 性 及 其 影 响 因 素 分 析]](https://doi.org/10.16339/j.cnki.hdxbzkb.2023069)*. Hunan Daxue Xuebao/Journal of Hunan University Natural Sciences, 50(5), 191–203.
+[28] Meng Xiao†, Jie Cui, Yadong Li, Jie Jiang, **Yi Shan**, Duhee Park (2023). *[Analysis on Propagation Characteristics of Rayleigh Waves in Ocean Sites and Their Influence Parameters; [海洋场地Rayleigh波传播特性及其影响因素分析]](https://doi.org/10.16339/j.cnki.hdxbzkb.2023069)*. Hunan Daxue Xuebao/Journal of Hunan University Natural Sciences, 50(5), 191–203.
 
 [27] Shuyang Guo, Jie Cui, **Yi Shan**\*, Yadong Li, Kelin Chen, Kezheng Yang (2023). *[Experimental Study on Liquefaction Characteristics of Coral Gravelly Soils with Different Particle Size Distributions](https://doi.org/10.3390/jmse11071356)*. Journal of Marine Science and Engineering, 11(7), 1356.
 
@@ -104,6 +122,9 @@ banner:
 [25] Yadong Li, Jinwen Zhou, **Yi Shan**\*, Jie Cui, Lixin Wei (2023). *[Seismic response analysis of immersed tunnels considering backfill materials of foundation under incidence of P waves; [P 波入射下考虑基槽回填材料的沉管隧道抗震分析]](https://doi.org/10.11779/CJGE20220249)*. Yantu Gongcheng Xuebao/Chinese Journal of Geotechnical Engineering, 45(6), 1190–1199.
 
 [24] Ziye Liufu†, Jie Yuan, **Yi Shan**\*, Jie Cui, Huawei Tong, Jitong Zhao (2023). *[Effect of particle size and gradation on compressive strength of MICP-treated calcareous sand](https://doi.org/10.1016/j.apor.2023.103723)*. Applied Ocean Research, 140, 103723.
+
+
+### 2022
 
 [23] Chenglong Jiao, Fujun Niu\*, Peifeng He, Lu Ren, Jing Luo, **Yi Shan** (2022). *[Deformation and Volumetric Change in a Typical Retrogressive Thaw Slump in Permafrost Regions of the Central Tibetan Plateau, China](https://doi.org/10.3390/rs14215592)*. Remote Sensing, 14(21), 5592.
 
@@ -127,6 +148,9 @@ banner:
 
 [13] **Yi Shan**, Junling Liang, Huawei Tong, Jie Yuan\*, Jitong Zhao (2022). *[Effect of different fibers on small-strain dynamic properties of microbially induced calcite precipitation–fiber combined reinforced calcareous sand](https://doi.org/10.1016/j.conbuildmat.2022.126343)*. Construction and Building Materials, 322, 126343.
 
+
+### 2021
+
 [12] Jitong Zhao†, Huawei Tong, **Yi Shan**, Jie Yuan\*, Qiuwang Peng, Junling Liang (2021). *[Effects of different types of fibers on the physical and mechanical properties of MICP-treated calcareous sand](https://doi.org/10.3390/ma14020268)*. Materials, 14(2), 268.
 
 [11] Yadong Li, Jianfeng Li, Jie Cui, **Yi Shan**\*, Yanfei Niu (2021). *[Experimental study on calcium carbide residue as a combined activator for coal gangue geopolymer and feasibility for soil stabilization](https://doi.org/10.1016/j.conbuildmat.2021.125465)*. Construction and Building Materials, 312, 125465.
@@ -135,32 +159,64 @@ banner:
 
 [9] **Yi Shan**, Xiqun Ke\* (2021). *[Reexamination of collapse failure of fine-grained soils and characteristics of related soil indexes](https://doi.org/10.1007/s12665-021-09678-4)*. Environmental Earth Sciences, 80(11), 402.
 
+
+### 2020
+
 [8] Jianfeng Li†, Jie Cui, **Yi Shan**, Yadong Li\*, Bo Ju (2020). *[Dynamic shear modulus and damping ratio of sand-rubber mixtures under large strain range](https://doi.org/10.3390/ma13184017)*. Materials, 13(18), 4017.
 
 [7] **Yi Shan**, Qinglin Meng, Shuman Yu, Haihong Mo, Yadong Li\* (2020). *[Energy based cyclic strength for the influence of mineral composition on artificial marine clay](https://doi.org/10.1016/j.enggeo.2020.105713)*. Engineering Geology, 274, 105713.
 
+
+### 2019
+
 [6] X. Ke, Junsheng Chen, **Yi Shan**\* (2019). *[A new failure criterion for determining the cyclic resistance of low-plasticity fine-grained tailings](https://doi.org/10.1016/j.enggeo.2019.105273)*. Engineering Geology, 261, 105273.
 
-[5] Hai-Hong Mo, **Yi Shan**, Hui-Zi Li, Shu-Zhuo Liu, Jun-Sheng Chen\* (2017). *[Energy-based method for analyzing accumulative plastic strain growth of tailing silt](https://doi.org/10.11779/CJGE201711002)*. Yantu Gongcheng Xuebao/Chinese Journal of Geotechnical Engineering, 39(11), 1956–1966.
+
+### 2017
+
+[5] Hai-Hong Mo, **Yi Shan**, Hui-Zi Li, Shu-Zhuo Liu, Jun-Sheng Chen\* (2017). *[Energy-based method for analyzing accumulative plastic strain growth of tailing silt; 基于能量法的尾粉土累积应变增长方式研究](https://doi.org/10.11779/CJGE201711002)*. Yantu Gongcheng Xuebao/Chinese Journal of Geotechnical Engineering, 39(11), 1956–1966.
 
 [4] Shuman Yu, **Yi Shan**\* (2017). *[Experimental Comparison and Study on Small-Strain Damping of Remolded Saturated Soft Clay](https://doi.org/10.1007/s10706-017-0244-6)*. Geotechnical and Geological Engineering, 35(5), 2479–2483.
 
-[3] Haihong Mo, **Yi Shan**, Hao Ma, Junsheng Chen\* (2016). *[Experimental study of dynamic shear moduli and microscopic-pore structure of soft clay](https://doi.org/10.13722/j.cnki.jrme.2015.1247)*. Yanshilixue Yu Gongcheng Xuebao/Chinese Journal of Rock Mechanics and Engineering, 35(7), 1445–1451.
 
-[2] Shu-Zhuo Liu, Hui-Zi Li, **Yi Shan**, Kang Li, Ling-Zhen Ba\* (2016). *[Energy method for analyzing dynamic pore water pressure model for tailing soil](https://doi.org/10.11779/CJGE201611015)*. Yantu Gongcheng Xuebao/Chinese Journal of Geotechnical Engineering, 38(11), 2051–2058.
+### 2016
+
+[3] Haihong Mo, **Yi Shan**, Hao Ma, Junsheng Chen\* (2016). *[Experimental study of dynamic shear moduli and microscopic-pore structure of soft clay; 软土动剪切模量与微观孔隙结构试验研究](https://doi.org/10.13722/j.cnki.jrme.2015.1247)*. Yanshilixue Yu Gongcheng Xuebao/Chinese Journal of Rock Mechanics and Engineering, 35(7), 1445–1451.
+
+[2] Shu-Zhuo Liu, Hui-Zi Li, **Yi Shan**, Kang Li, Ling-Zhen Ba\* (2016). *[Energy method for analyzing dynamic pore water pressure model for tailing soil; 基于能量法的尾矿土动孔压模型研究](https://doi.org/10.11779/CJGE201611015)*. Yantu Gongcheng Xuebao/Chinese Journal of Geotechnical Engineering, 38(11), 2051–2058.
 
 [1] **Yi Shan**\*, Hai-hong Mo, Shu-man Yu, Jun-sheng Chen (2016). *[Analysis of the Maximum Dynamic Shear Modulus and Particle Arrangement Properties of Saturated Soft Clay Soils](https://doi.org/10.1007/s11204-016-9390-8)*. Soil Mechanics and Foundation Engineering, 53(4), 226–232.
 
 ## Conference Papers
 
+
+### 2026
+
+[8] Ziye Liufu†, Jie Cui, Huawei Tong, Jinyuan Yuan, **Yi Shan** (2026). *[Biocomposite treatment for sand: enhancing shear strength and reducing carbon emissions](https://www.issmge.org/publications/publication/biocomposite-treatment-for-sand-enhancing-shear-strength-and-reducing-carbon-emissions)*. 21st International Conference on Soil Mechanics and Geotechnical Engineering, Vienna.
+
+[7] Haowei Yang†, Jie Cui, Wei Zhang, Pengfei Dang, Yadong Li, **Yi Shan** (2026). *[Analysis of the amplification factor for linear seismic response in a two-dimensional homogeneous V-shaped site](https://doi.org/10.53243/ICSMGE2026-607)*. 21st International Conference on Soil Mechanics and Geotechnical Engineering, Vienna.
+
 [6] Yuxin Wang†, Jie Cui, Shihua Liang, Deluan Feng, **Yi Shan** (2026). *[Effects of biological treatment and particle size on properties and microstructure of microbial cement recycled aggregate (MCRB)](https://doi.org/10.53243/icsmge2026-572)*. International Conference on Soil Mechanics and Geotechnical Engineering.
 
+
+### 2025
+
 [5] Qiming Chen, Chao Zhang, Zhiming He, **Yi Shan**, Zhenqin Huang, Ziyang Liu (2025). *[A Seismic Analysis Approach for Subway Stations Considering Rainfall Infiltration](https://doi.org/10.1007/978-981-96-4698-2_82)*. Lecture Notes in Civil Engineering, 599, 854–863.
+
+
+### 2024
 
 [4] Wenbo Wang†, Yadong Li, **Yi Shan**, Jie Cui, Pengfei Dang (2024). *[Assessment of applicability of equivalent linear and nonlinear analysis methods for site response analysis in deep soil site](https://doi.org/10.3208/jgssp.v10.OS-3-03)*. Japanese Geotechnical Society Special Publication, 10(14), 411–416.
 
 [3] **Yi Shan**, Jitong Zhao†, Huawei Tong, Jie Cui, Jie Yuan, Rongkang Qiu (2024). *[Liquefaction resistance of MICP solidified calcareous sand with carbon fiber](https://doi.org/10.3208/jgssp.v10.OS-45-04)*. Japanese Geotechnical Society Special Publication, 10(56), 2113–2117.
 
+
+### 2020
+
 [2] Xiqun Ke†, Junsheng Chen, Weidong Pan, **Yi Shan** (2020). *[An Energy-Based Process Evaluation for Low-Plasticity Fine-Grained Soil during Cyclic Loading](https://doi.org/10.1061/9780784482810.009)*. Geotechnical Special Publication.
 
+
+### 2019
+
 [1] **Y. Shan**, J. Chen, X. Ke, H. Mo (2019). *[Resonant column test study of the effect of clay minerals on maximum dynamic shear modulus in marine clay](https://www.issmge.org/publications/publication/resonant-column-test-study-of-the-effect-of-clay-minerals-on-maximum-dynamic-shear-modulus-in-marine-clay)*. Earthquake Geotechnical Engineering for Protection and Development of Environment and Constructions- Proceedings of the 7th International Conference on Earthquake Geotechnical Engineering, 2019.
+
