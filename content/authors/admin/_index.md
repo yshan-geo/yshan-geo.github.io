@@ -105,4 +105,4 @@ work:
 
 ## About Me
 
-Yi Shan is an associate professor of geotechnical engineering at the Guangzhou University. His research interests include progressive failure mechanisms in sand–clay mixtures, static and dynamic behavior of problematic soils and sustainable stabilization techniques, site-specific ground motion analysis and seismic design of underground structures.
+Yi Shan is an associate professor and master's supervisor at Guangzhou University. He studies soil dynamics, biological and low-carbon ground improvement, site-specific ground motion, and seismic resilience of underground structures. He has led national and provincial research projects and published more than 80 academic papers.
