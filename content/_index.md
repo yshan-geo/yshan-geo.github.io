@@ -47,10 +47,13 @@ sections:
         #### Seismic response and mitigation of underground structures
         We investigate immersed tunnels, shield tunnels, metro stations and buried pipelines, including joint behaviour, soil–structure interaction, fault crossings, seismic vulnerability and mitigation measures.
         
-        [Research projects and funding](/projects/) · [People and theses](/people/)
+        [People](/people/) · [Publication](/publication/) · [Projects](/projects/)
         
   - block: markdown
     id: papers
+    design:
+      visibility:
+        hide: true
     content:
       title: Representative Journal Publications, 2024–2026
       text: |-
@@ -107,6 +110,12 @@ sections:
         [22] [单毅，平阳泽，袁杰\*，崔杰，童华炜，李亚东. 基于颗粒尺寸与级配的微生物固化钙质砂最大动剪切模量试验研究. 岩石力学与工程学报，2024，43(10)：2455-2465.](https://doi.org/10.13722/j.cnki.jrme.2024.0140)
 
         [23] [郭舒洋†，崔杰，吴杨，单毅\*，中田幸男，梶山慎太郎. 饱和珊瑚砂液化特性动三轴试验研究. 地震工程学报，2024，1：84-94.](https://coaa.istic.ac.cn/openjournal/periodical/xbdzxb?activeIssue=001&activeYear=2024&prePage=1)
+
+        ### Conference Papers
+
+        [1] [Effects of biological treatment and particle size on properties and microstructure of microbial cement recycled aggregate (MCRB). International Conference on Soil Mechanics and Geotechnical Engineering, 2026.](https://doi.org/10.53243/icsmge2026-572)
+
+        [2] [A Seismic Analysis Approach for Subway Stations Considering Rainfall Infiltration. Lecture Notes in Civil Engineering, 2025.](https://doi.org/10.1007/978-981-96-4698-2_82)
 ---
 
 
