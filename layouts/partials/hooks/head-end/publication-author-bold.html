@@ -1,17 +1,4 @@
 {{ if eq .Section "publication" }}
-{{ if .IsSection }}
-<script>
-document.addEventListener('DOMContentLoaded', () => {
-  const heading = document.querySelector('article h1');
-  if (heading && !document.querySelector('#orcid-additions')) {
-    const additions = document.createElement('section');
-    additions.id = 'orcid-additions';
-    additions.innerHTML = {{ .Content | jsonify | safeJS }};
-    heading.closest('article').insertAdjacentElement('afterend', additions);
-  }
-});
-</script>
-{{ end }}
 <script>
 document.addEventListener('DOMContentLoaded', function () {
   const root = document.querySelector('main') || document.body;
