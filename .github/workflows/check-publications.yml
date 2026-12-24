@@ -1,0 +1,31 @@
+name: Quarterly publication check
+
+on:
+  schedule:
+    # January, April, July and October; first Monday at 02:17 UTC.
+    - cron: '17 2 1-7 1,4,7,10 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Query OpenAlex by ORCID
+        env:
+          ORCID: 0000-0002-6513-1189
+        run: python .github/scripts/check_publications.py
+      - name: Create review pull request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          commit-message: 'chore: quarterly publication review'
+          title: 'Review newly detected publications'
+          body: 'Quarterly OpenAlex check; verify the report before updating the site.'
+          branch: automated/publication-check
+          delete-branch: true
+          add-paths: .github/publication-review.md
+          labels: automated-pr, publications
