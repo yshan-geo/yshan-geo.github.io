@@ -30,6 +30,9 @@ organizations:
 # Social network links
 # Need to use another icon? Simply download the SVG icon to your `assets/media/icons/` folder.
 profiles:
+  - icon: hero/eye
+    url: https://visitor-badge.laobi.icu/badge?page_id=yshan-geo.github.io
+    label: Page visitors
   - icon: at-symbol
     url: 'mailto:yshan@gzhu.edu.cn'
     label: E-mail Me
