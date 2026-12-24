@@ -71,6 +71,10 @@ education:
     date_end: 2010-06-30
     summary: ''
 work:
+  - position: Associate Professor
+    company_name: School of Civil Engineering and Transportation, Guangzhou University
+    date_start: 2023-01-01
+    date_end: ''
   - position: Visiting fellow
     company_name: Department of Geosciences, University of Padova, Italy
     company_url: ''
