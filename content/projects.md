@@ -11,8 +11,6 @@ sections:
         - National Natural Science Foundation of China, General Program (2025–2028). Mechanism of enzyme-induced calcium carbonate precipitation for liquefaction resistance reinforcement and seismic stability evaluation in saturated cohesive sand.
         - Natural Science Foundation of Guangdong Province (2025–2027). Seismic response mechanism and seismic resilience assessment of immersed tunnels in silty backfill sites.
         - Key Laboratory of the Ministry of Emergency Management (2025–2027). Dynamic properties and mesoscopic mechanisms of EICP-treated clayey sand considering transitional scale effects.
-        - Guangzhou Basic Research Program, Joint Municipal–University–Enterprise Funding (2025–2026).
-        - Guangzhou Basic and Applied Basic Research Program (2024–2026).
         - National Natural Science Foundation of China, Young Scientists Fund (2021–2023). Transitional failure mode and micromechanism of low-plasticity fine-grained soil under cyclic loading.
         - Natural Science Foundation of Guangdong Province (2023–2025). Multiscale coupling experiment and mechanism study on oscillatory shear rheological properties of marine sedimentary soils.
         - Chinese Postdoctoral Science Foundation (2020–2022). Multiscale dynamic characteristics and transitional failure mechanism of low-plasticity fine-grained soil under cyclic loading.
