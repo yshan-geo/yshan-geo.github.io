@@ -1,23 +1,18 @@
 ---
 title: Teaching
-summary: My courses
 type: landing
-
-cascade:
-  - _target:
-      kind: page
-    params:
-      show_breadcrumb: true
-
 sections:
-  - block: collection
-    id: teaching
+  - block: markdown
     content:
       title: Teaching
-      filters:
-        folders:
-          - teaching
-    design:
-      view: article-grid
-      columns: 2
+      text: |-
+        ## Undergraduate courses
+        
+        - Soil Mechanics（土力学）
+        - Foundation Engineering（基础工程）
+        - Civil Engineering Construction（土木工程施工）
+        
+        ## Graduate course
+        
+        - Theory and Applications of Geotechnical Engineering（岩土工程理论与应用）
 ---
