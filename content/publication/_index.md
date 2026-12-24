@@ -49,7 +49,7 @@ banner:
 
 [52] Chenglang Li†, Jie Yuan, Jie Cui, **Yi Shan**\*, Shuman Yu (2025). [Mohr–Coulomb-Model-Based Study on Gas Hydrate-Bearing Sediments and Associated Variance-Based Global Sensitivity Analysis](https://doi.org/10.3390/jmse13030440). *Journal of Marine Science and Engineering*.
 
-[51] Haowei Yang†, Bing Sun, Jie Cui, Sheng Zeng, **Yi Shan** (2025). [A Novel Rock Damping Ratio and Damping Coefficient Based on Linear Energy Damping Law](https://doi.org/10.1007/s00603-025-04466-z). *Rock Mechanics and Rock Engineering*.
+[51] Haowei Yang†, Bing Sun\*, Jie Cui, Sheng Zeng, **Yi Shan** (2025). [A Novel Rock Damping Ratio and Damping Coefficient Based on Linear Energy Damping Law](https://doi.org/10.1007/s00603-025-04466-z). *Rock Mechanics and Rock Engineering*.
 
 [50] Hongyu Chen†, Jie Cui, Yadong Li\*, Zhiyong Ouyang, **Yi Shan**, Xiangyun Huang (2025). [Influence of Internal Water on Dynamic Response of Underground Pipelines](https://doi.org/10.1007/s11204-025-10067-3). *Soil Mechanics and Foundation Engineering*, 62(4), 348–356.
 
@@ -73,7 +73,7 @@ banner:
 
 [40] Jianfeng Li†, **Yi Shan**\*, Pengpeng Ni, Jie Cui, Yadong Li, Jinwen Zhou (2024). [Mechanics, durability, and microstructure analysis of marine soil stabilized by an eco-friendly calcium carbide residue-activated coal gangue geopolymer](https://doi.org/10.1016/j.cscm.2023.e02687). *Case Studies in Construction Materials*.
 
-[39] Lingfeng Guo, Yingguang Fang, Yafei Xu, Renguo Gu, Shufeng Bao, **Yi Shan** (2024). [Saline seepage circulation experiment study on low plastic limit clays combined with microscale tests and the fractal theory](https://doi.org/10.1007/s10064-024-04005-0). *Bulletin of Engineering Geology and the Environment*.
+[39] Lingfeng Guo, Yingguang Fang\*, Yafei Xu, Renguo Gu, Shufeng Bao, **Yi Shan** (2024). [Saline seepage circulation experiment study on low plastic limit clays combined with microscale tests and the fractal theory](https://doi.org/10.1007/s10064-024-04005-0). *Bulletin of Engineering Geology and the Environment*.
 
 [38] **Yi Shan**, Yangze Ping, Jie Yuan\*, Jie Cui, Huawei Tong, Yadong Li (2024). [Experimental study on maximum dynamic shear modulus of MICP-treated calcareous sand based on particle size and gradation; [基于颗粒尺寸与级配的微生物固化钙质砂最大动剪切模量试验研究]](https://doi.org/10.13722/j.cnki.jrme.2024.0140). *Yanshilixue Yu Gongcheng Xuebao/Chinese Journal of Rock Mechanics and Engineering*.
 
@@ -83,7 +83,7 @@ banner:
 
 [35] Chenglong Jiao\*, Yizhao Wang, **Yi Shan**, Peifeng He, Junlin He (2023). [Quantifying the effect of a retrogressive thaw slump on soil freeze–thaw erosion in permafrost regions on the Qinghai–Tibet Plateau, China](https://doi.org/10.1002/ldr.4631). *Land Degradation and Development*.
 
-[34] Guokai Li, Hongping Yuan, **Yi Shan**, Guiye Lin, Guojie Xie, Andrea Giordano (2023). [Architectural Cultural Heritage Conservation: Fire Risk Assessment of Ancient Vernacular Residences Based on FAHP and EWM](https://doi.org/10.3390/app132212368). *Applied Sciences (Switzerland)*.
+[34] Guokai Li, Hongping Yuan\*, **Yi Shan**, Guiye Lin, Guojie Xie, Andrea Giordano (2023). [Architectural Cultural Heritage Conservation: Fire Risk Assessment of Ancient Vernacular Residences Based on FAHP and EWM](https://doi.org/10.3390/app132212368). *Applied Sciences (Switzerland)*.
 
 [33] Jianfeng Li†, **Yi Shan**, Pengpeng Ni, Yadong Li\*, Jie Cui, Jinwen Zhou (2023). [Multiscale experimental analysis of marine clay stabilized with coal gangue–calcium carbide residue geopolymer](https://doi.org/10.1007/s11440-023-02055-4). *Acta Geotechnica*.
 
@@ -97,9 +97,9 @@ banner:
 
 [28] Meng Xiao†, Jie Cui, Yadong Li, Jie Jiang, **Yi Shan**, Duhee Park (2023). [Analysis on Propagation Characteristics of Rayleigh Waves in Ocean Sites and Their Influence Parameters; [海 洋 场 地 Rayleigh 波 传 播 特 性 及 其 影 响 因 素 分 析]](https://doi.org/10.16339/j.cnki.hdxbzkb.2023069). *Hunan Daxue Xuebao/Journal of Hunan University Natural Sciences*.
 
-[27] Shuyang Guo, Jie Cui, **Yi Shan**, Yadong Li, Kelin Chen, Kezheng Yang (2023). [Experimental Study on Liquefaction Characteristics of Coral Gravelly Soils with Different Particle Size Distributions](https://doi.org/10.3390/jmse11071356). *Journal of Marine Science and Engineering*.
+[27] Shuyang Guo, Jie Cui, **Yi Shan**\*, Yadong Li, Kelin Chen, Kezheng Yang (2023). [Experimental Study on Liquefaction Characteristics of Coral Gravelly Soils with Different Particle Size Distributions](https://doi.org/10.3390/jmse11071356). *Journal of Marine Science and Engineering*.
 
-[26] Wenbo Wang†, Jie Cui, **Yi Shan**, Yadong Li, Zhenkun Hou (2023). [Numerical analysis of slurry flow in pile-end grouting of the drilling with prestressed concrete pipes](https://doi.org/10.1002/suco.202200906). *Structural Concrete*.
+[26] Wenbo Wang†, Jie Cui, **Yi Shan**\*, Yadong Li, Zhenkun Hou (2023). [Numerical analysis of slurry flow in pile-end grouting of the drilling with prestressed concrete pipes](https://doi.org/10.1002/suco.202200906). *Structural Concrete*.
 
 [25] Yadong Li, Jinwen Zhou, **Yi Shan**\*, Jie Cui, Lixin Wei (2023). [Seismic response analysis of immersed tunnels considering backfill materials of foundation under incidence of P waves; [P 波入射下考虑基槽回填材料的沉管隧道抗震分析]](https://doi.org/10.11779/CJGE20220249). *Yantu Gongcheng Xuebao/Chinese Journal of Geotechnical Engineering*.
 
@@ -135,7 +135,7 @@ banner:
 
 [9] **Yi Shan**, Xiqun Ke\* (2021). [Reexamination of collapse failure of fine-grained soils and characteristics of related soil indexes](https://doi.org/10.1007/s12665-021-09678-4). *Environmental Earth Sciences*, 80(11), 402.
 
-[8] Jianfeng Li†, Jie Cui, **Yi Shan**, Yadong Li, Bo Ju (2020). [Dynamic shear modulus and damping ratio of sand-rubber mixtures under large strain range](https://doi.org/10.3390/ma13184017). *Materials*.
+[8] Jianfeng Li†, Jie Cui, **Yi Shan**, Yadong Li\*, Bo Ju (2020). [Dynamic shear modulus and damping ratio of sand-rubber mixtures under large strain range](https://doi.org/10.3390/ma13184017). *Materials*.
 
 [7] **Yi Shan**, Qinglin Meng, Shuman Yu, Haihong Mo, Yadong Li\* (2020). [Energy based cyclic strength for the influence of mineral composition on artificial marine clay](https://doi.org/10.1016/j.enggeo.2020.105713). *Engineering Geology*.
 
