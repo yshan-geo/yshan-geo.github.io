@@ -7,9 +7,7 @@ banner:
   image: ''
 ---
 
-## Additional journal articles identified from ORCID
-
-The following records are being integrated into the chronological publication list. Titles link directly to the publisher through their DOI.
+## Additional Journal Articles
 
 - Yi Shan, Zhaoqiang Chen, Chunshan Yang, Yadong Li, Jie Cui, Rui Wang (2027). [Energy-based assessment of liquefaction and reliquefaction resistance of gravel–clay mixtures in transportation fills](https://doi.org/10.1016/j.trgeo.2026.102540). *Transportation Geotechnics*, 68, 102540.
 - Yadong Li, Pengfei Zheng, Zefu Li, Junyi Li, Jie Cui, Yi Shan (2027). [Mechanical performance and failure-mitigation mechanism of a steel–rubber–aluminium-alloy-bar functional lining segment for fault-crossing shield tunnels](https://doi.org/10.1016/j.tws.2026.115855). *Thin-Walled Structures*, 232, 115855.
