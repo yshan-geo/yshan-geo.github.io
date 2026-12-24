@@ -8,13 +8,13 @@ main:
   - name: Research
     url: /#research
     weight: 20
-  - name: Publications
+  - name: Publication
     url: /#papers
     weight: 30
   - name: 学院主页
     url: https://tm.gzhu.edu.cn/info/1061/4012.htm
     weight: 40
-  - name: Projects
+  - name: Project
     url: /projects/
     weight: 41
   - name: Teaching
