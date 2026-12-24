@@ -1,0 +1,24 @@
+name: Quarterly ORCID review
+on:
+  schedule:
+    - cron: '17 2 1 1,4,7,10 *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fetch public ORCID works
+        run: python .github/scripts/check_orcid_publications.py
+      - name: Display review report
+        run: cat .github/orcid-review.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: orcid-review
+          path: .github/orcid-review.md
+          include-hidden-files: true
