@@ -110,7 +110,7 @@ banner:
 
 ### 2023
 
-[38] Shuyang Guo†, Jie Cui, Yang Wu, **Yi Shan**\*, Yukio Nakata (2023). *[Dynamic triXiqun Ke, Junsheng ChenXiqun Ke†, Junsheng Chenaxial experimental study on the liquefaction characteristics of saturated coral sand; 饱和珊瑚砂液化特性动三轴试验研究](https://coaa.istic.ac.cn/openjournal/periodical/xbdzxb?activeIssue=001&activeYear=2024&prePage=1)*. China Earthquake Engineering Journal, 45(6), 84–94.
+[38] Shuyang Guo†, Jie Cui, Yang Wu, **Yi Shan**\*, Yukio Nakata (2023). *[Dynamic triaxial experimental study on the liquefaction characteristics of saturated coral sand; 饱和珊瑚砂液化特性动三轴试验研究](https://coaa.istic.ac.cn/openjournal/periodical/xbdzxb?activeIssue=001&activeYear=2024&prePage=1)*. China Earthquake Engineering Journal, 45(6), 84–94.
 
 [37] Chenglong Jiao\*, Yizhao Wang, **Yi Shan**, Peifeng He, Junlin He (2023). *[Quantifying the effect of a retrogressive thaw slump on soil freeze–thaw erosion in permafrost regions on the Qinghai–Tibet Plateau, China](https://doi.org/10.1002/ldr.4631)*. Land Degradation and Development, 34(9), 2573–2588.
 
@@ -192,7 +192,7 @@ banner:
 
 ### 2017
 
-[5] Hai-Hong Mo, **Yi Shan**, Hui-Zi Li, Shu-Zhuo Liu, Jun-Sheng Chen\* (2017). *[Energy-based method for analyzing accumulative plastic strain growth of tailing silt; 基于能量法的尾粉土累积应变增长方式研究](https://www.cgejournal.com/article/doi/10.11779/CJGE201711002)*. Yantu Gongcheng Xuebao/Chinese Journal of Geotechnical Engineering, 39(11), 1959–1966.
+[5] Haihong Mo, **Yi Shan**, Huizi Li, Shuzhuo Liu, Junsheng Chen\* (2017). *[Energy-based method for analyzing accumulative plastic strain growth of tailing silt; 基于能量法的尾粉土累积应变增长方式研究](https://www.cgejournal.com/article/doi/10.11779/CJGE201711002)*. Yantu Gongcheng Xuebao/Chinese Journal of Geotechnical Engineering, 39(11), 1959–1966.
 
 [4] Shuman Yu, **Yi Shan**\* (2017). *[Experimental comparison and study on small-strain damping of remolded saturated soft clay](https://doi.org/10.1007/s10706-017-0244-6)*. Geotechnical and Geological Engineering, 35(5), 2479–2483.
 
@@ -201,9 +201,9 @@ banner:
 
 [3] Haihong Mo, **Yi Shan**, Hao Ma, Junsheng Chen\* (2016). *[Experimental study of dynamic shear moduli and microscopic-pore structure of soft clay; 软土动剪切模量与微观孔隙结构试验研究](https://doi.org/10.13722/j.cnki.jrme.2015.1247)*. Yanshilixue Yu Gongcheng Xuebao/Chinese Journal of Rock Mechanics and Engineering, 35(7), 1445–1451.
 
-[2] Shu-Zhuo Liu, Hui-Zi Li, **Yi Shan**, Kang Li, Ling-Zhen Ba\* (2016). *[Energy method for analyzing dynamic pore water pressure model for tailing soil; 基于能量法的尾矿土动孔压模型研究](https://doi.org/10.11779/CJGE201611015)*. Yantu Gongcheng Xuebao/Chinese Journal of Geotechnical Engineering, 38(11), 2051–2058.
+[2] Shuzhuo Liu, Huizi Li, **Yi Shan**, Kang Li, Lingzhen Ba\* (2016). *[Energy method for analyzing dynamic pore water pressure model for tailing soil; 基于能量法的尾矿土动孔压模型研究](https://doi.org/10.11779/CJGE201611015)*. Yantu Gongcheng Xuebao/Chinese Journal of Geotechnical Engineering, 38(11), 2051–2058.
 
-[1] **Yi Shan**\*, Hai-hong Mo, Shu-man Yu, Jun-sheng Chen (2016). *[Analysis of the maximum dynamic shear modulus and particle arrangement properties of saturated soft clay soils](https://doi.org/10.1007/s11204-016-9390-8)*. Soil Mechanics and Foundation Engineering, 53(4), 226–232.
+[1] **Yi Shan**\*, Haihong Mo, Shu-man Yu, Junsheng Chen (2016). *[Analysis of the maximum dynamic shear modulus and particle arrangement properties of saturated soft clay soils](https://doi.org/10.1007/s11204-016-9390-8)*. Soil Mechanics and Foundation Engineering, 53(4), 226–232.
 
 ## Conference Papers
 
