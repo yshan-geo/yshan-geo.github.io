@@ -110,7 +110,7 @@ banner:
 
 ### 2023
 
-[38] Shuyang Guo†, Jie Cui, Yang Wu, **Yi Shan**\*, Yukio Nakata (2023). *[Dynamic triaxial experimental study on the liquefaction characteristics of saturated coral sand; 饱和珊瑚砂液化特性动三轴试验研究](https://coaa.istic.ac.cn/openjournal/periodical/xbdzxb?activeIssue=001&activeYear=2024&prePage=1)*. China Earthquake Engineering Journal, 45(6), 84–94.
+[38] Shuyang Guo†, Jie Cui, Yang Wu, **Yi Shan**\*, Yukio Nakata (2023). *[Dynamic triXiqun Ke, Junsheng ChenXiqun Ke†, Junsheng Chenaxial experimental study on the liquefaction characteristics of saturated coral sand; 饱和珊瑚砂液化特性动三轴试验研究](https://coaa.istic.ac.cn/openjournal/periodical/xbdzxb?activeIssue=001&activeYear=2024&prePage=1)*. China Earthquake Engineering Journal, 45(6), 84–94.
 
 [37] Chenglong Jiao\*, Yizhao Wang, **Yi Shan**, Peifeng He, Junlin He (2023). *[Quantifying the effect of a retrogressive thaw slump on soil freeze–thaw erosion in permafrost regions on the Qinghai–Tibet Plateau, China](https://doi.org/10.1002/ldr.4631)*. Land Degradation and Development, 34(9), 2573–2588.
 
