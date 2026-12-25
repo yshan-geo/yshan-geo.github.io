@@ -187,7 +187,7 @@ banner:
 
 ### 2019
 
-[6] X. Ke, Junsheng Chen, **Yi Shan**\* (2019). *[A new failure criterion for determining the cyclic resistance of low-plasticity fine-grained tailings](https://doi.org/10.1016/j.enggeo.2019.105273)*. Engineering Geology, 261, 105273.
+[6] Xiqun Ke†, Junsheng Chen, **Yi Shan**\* (2019). *[A new failure criterion for determining the cyclic resistance of low-plasticity fine-grained tailings](https://doi.org/10.1016/j.enggeo.2019.105273)*. Engineering Geology, 261, 105273.
 
 
 ### 2017
