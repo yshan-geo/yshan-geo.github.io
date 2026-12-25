@@ -47,7 +47,7 @@ banner:
 
 ### 2025
 
-[66] Minyi Peng, Jie Yuan, **Yi Shan**, Huawei Tong, Jie Cui (2025). *[Laboratory-scale model tests and numerical analysis of factors influencing the end-bearing capacity of rock-socketed piles in karst areas; 岩溶区嵌岩桩桩端承载力影响因素室内缩尺模型试验及数值模拟分析](https://doi.org/10.19731/j.gdtmyjz.2025.03.011)*. Guangdong Architecture and Civil Engineering, 32(3).
+[66] Minyi Peng†, Jie Yuan\*, **Yi Shan**, Huawei Tong, Jie Cui (2025). *[Laboratory-scale model tests and numerical analysis of factors influencing the end-bearing capacity of rock-socketed piles in karst areas; 岩溶区嵌岩桩桩端承载力影响因素室内缩尺模型试验及数值模拟分析](https://doi.org/10.19731/j.gdtmyjz.2025.03.011)*. Guangdong Architecture and Civil Engineering, 32(3).
 
 [65] Hongyu Chen†, Jie Cui, Yadong Li\*, Zhiyong Ouyang, Xiangyun Huang, **Yi Shan** (2025). *[Seismic response analysis of buried pipelines with varying stiffness by shaking table tests](https://link.springer.com/article/10.1007/s11803-025-2322-8)*. Earthquake Engineering and Engineering Vibration, 24(2), 583–594.
 
@@ -110,7 +110,7 @@ banner:
 
 ### 2023
 
-[38] Shuyang Guo, Jie Cui, Yang Wu, **Yi Shan**, Yukio Nakata (2023). *[Dynamic triaxial experimental study on the liquefaction characteristics of saturated coral sand; 饱和珊瑚砂液化特性动三轴试验研究](https://coaa.istic.ac.cn/openjournal/periodical/xbdzxb?activeIssue=001&activeYear=2024&prePage=1)*. China Earthquake Engineering Journal, 45(6), 84–94.
+[38] Shuyang Guo†, Jie Cui, Yang Wu, **Yi Shan**\*, Yukio Nakata (2023). *[Dynamic triaxial experimental study on the liquefaction characteristics of saturated coral sand; 饱和珊瑚砂液化特性动三轴试验研究](https://coaa.istic.ac.cn/openjournal/periodical/xbdzxb?activeIssue=001&activeYear=2024&prePage=1)*. China Earthquake Engineering Journal, 45(6), 84–94.
 
 [37] Chenglong Jiao\*, Yizhao Wang, **Yi Shan**, Peifeng He, Junlin He (2023). *[Quantifying the effect of a retrogressive thaw slump on soil freeze–thaw erosion in permafrost regions on the Qinghai–Tibet Plateau, China](https://doi.org/10.1002/ldr.4631)*. Land Degradation and Development, 34(9), 2573–2588.
 
@@ -139,9 +139,9 @@ banner:
 
 ### 2022
 
-[25] Junguang Huang, Peiyan Fan, **Yi Shan**, Weike Li, Lei Li (2022). *[Unsaturated properties of granite residual soil and slope stability analysis; 花岗岩残积土非饱和特性及其边坡稳定性研究](https://www.buildingstructure.cn/)*. Building Structure, 52(24).
+[25] Junguang Huang, Peiyan Fan, **Yi Shan**, Weike Li, Lei Li\* (2022). *[Unsaturated properties of granite residual soil and slope stability analysis; 花岗岩残积土非饱和特性及其边坡稳定性研究](https://www.buildingstructure.cn/)*. Building Structure, 52(24).
 
-[24] Wei Li, Shuzhuo Liu, **Yi Shan**, Weixiang Sun (2022). *[Effects of water content on the rheological behavior and rheological parameters of marine clay; 不同含水率对海相黏土流变特性和流变参数的影响](https://shdx.cbpt.cnki.net/portal)*. Journal of Guangdong Ocean University, 42(2), 120–125.
+[24] Wei Li†, Shuzhuo Liu, **Yi Shan**\*, Weixiang Sun (2022). *[Effects of water content on the rheological behavior and rheological parameters of marine clay; 不同含水率对海相黏土流变特性和流变参数的影响](https://shdx.cbpt.cnki.net/portal)*. Journal of Guangdong Ocean University, 42(2), 120–125.
 
 
 [23] Chenglong Jiao, Fujun Niu\*, Peifeng He, Lu Ren, Jing Luo, **Yi Shan** (2022). *[Deformation and volumetric change in a typical retrogressive thaw slump in permafrost regions of the central Tibetan Plateau, China](https://doi.org/10.3390/rs14215592)*. Remote Sensing, 14(21), 5592.
