@@ -110,38 +110,39 @@ banner:
 
 ### 2023
 
-[38] Chenglong Jiao\*, Yizhao Wang, **Yi Shan**, Peifeng He, Junlin He (2023). *[Quantifying the effect of a retrogressive thaw slump on soil freeze–thaw erosion in permafrost regions on the Qinghai–Tibet Plateau, China](https://doi.org/10.1002/ldr.4631)*. Land Degradation and Development, 34(9), 2573–2588.
+[38] Shuyang Guo, Jie Cui, Yang Wu, **Yi Shan**, Yukio Nakata (2023). *[Dynamic triaxial experimental study on the liquefaction characteristics of saturated coral sand; 饱和珊瑚砂液化特性动三轴试验研究](https://coaa.istic.ac.cn/openjournal/periodical/xbdzxb?activeIssue=001&activeYear=2024&prePage=1)*. China Earthquake Engineering Journal, 45(6), 84–94.
 
-[37] Guokai Li, Hongping Yuan\*, **Yi Shan**, Guiye Lin, Guojie Xie, Andrea Giordano (2023). *[Architectural cultural heritage conservation: Fire risk assessment of ancient vernacular residences based on FAHP and EWM](https://doi.org/10.3390/app132212368)*. Applied Sciences (Switzerland), 13(22), 12368.
+[37] Chenglong Jiao\*, Yizhao Wang, **Yi Shan**, Peifeng He, Junlin He (2023). *[Quantifying the effect of a retrogressive thaw slump on soil freeze–thaw erosion in permafrost regions on the Qinghai–Tibet Plateau, China](https://doi.org/10.1002/ldr.4631)*. Land Degradation and Development, 34(9), 2573–2588.
 
-[36] Jianfeng Li†, **Yi Shan**, Pengpeng Ni, Yadong Li\*, Jie Cui, Jinwen Zhou (2023). *[Multiscale experimental analysis of marine clay stabilized with coal gangue–calcium carbide residue geopolymer](https://doi.org/10.1007/s11440-023-02055-4)*. Acta Geotechnica, 18(11), 5921–5939.
+[36] Guokai Li, Hongping Yuan\*, **Yi Shan**, Guiye Lin, Guojie Xie, Andrea Giordano (2023). *[Architectural cultural heritage conservation: Fire risk assessment of ancient vernacular residences based on FAHP and EWM](https://doi.org/10.3390/app132212368)*. Applied Sciences (Switzerland), 13(22), 12368.
 
-[35] Jie Yuan, Yuanyuan Li, **Yi Shan**\*, Huawei Tong, Jitong Zhao (2023). *[Effect of magnesium ions on the mechanical properties of soil reinforced by microbially induced carbonate precipitation](https://doi.org/10.1061/JMCEE7.MTENG-15080)*. Journal of Materials in Civil Engineering, 35(11), 04023413.
+[35] Jianfeng Li†, **Yi Shan**, Pengpeng Ni, Yadong Li\*, Jie Cui, Jinwen Zhou (2023). *[Multiscale experimental analysis of marine clay stabilized with coal gangue–calcium carbide residue geopolymer](https://doi.org/10.1007/s11440-023-02055-4)*. Acta Geotechnica, 18(11), 5921–5939.
 
-[34] Jinwen Zhou†, Jie Cui, Yadong Li\*, **Yi Shan**, Marco Donà, Kezheng Yang (2023). *[Prediction of the seismic behavior and backfilling scheme optimization of immersed tunnel based on the ruyifang project](https://doi.org/10.1016/j.soildyn.2023.107961)*. Soil Dynamics and Earthquake Engineering, 171, 107961.
+[34] Jie Yuan, Yuanyuan Li, **Yi Shan**\*, Huawei Tong, Jitong Zhao (2023). *[Effect of magnesium ions on the mechanical properties of soil reinforced by microbially induced carbonate precipitation](https://doi.org/10.1061/JMCEE7.MTENG-15080)*. Journal of Materials in Civil Engineering, 35(11), 04023413.
 
-[33] Jitong Zhao†, **Yi Shan**\*, Huawei Tong, Jie Yuan, Jiaming Liu (2023). *[Study on calcareous sand treated by MICP in different NaCl concentrations](https://doi.org/10.1080/19648189.2022.2130439)*. European Journal of Environmental and Civil Engineering, 27(10), 3137–3156.
+[33] Jinwen Zhou†, Jie Cui, Yadong Li\*, **Yi Shan**, Marco Donà, Kezheng Yang (2023). *[Prediction of the seismic behavior and backfilling scheme optimization of immersed tunnel based on the ruyifang project](https://doi.org/10.1016/j.soildyn.2023.107961)*. Soil Dynamics and Earthquake Engineering, 171, 107961.
 
-[32] Meng Xiao†, Jie Cui\*, Ya-Dong Li, **Yi Shan**, Xing Wang (2023). *[Propagation and attenuation characteristics of Rayleigh waves in the irregular bottom of the ocean in porous half-spaces](https://doi.org/10.1080/17455030.2021.1873456)*. Waves in Random and Complex Media, 33(1), 27–48.
+[32] Jitong Zhao†, **Yi Shan**\*, Huawei Tong, Jie Yuan, Jiaming Liu (2023). *[Study on calcareous sand treated by MICP in different NaCl concentrations](https://doi.org/10.1080/19648189.2022.2130439)*. European Journal of Environmental and Civil Engineering, 27(10), 3137–3156.
 
-[31] Meng Xiao†, Jie Cui, Yadong Li, Jie Jiang, **Yi Shan**, Duhee Park (2023). *[Analysis on propagation characteristics of Rayleigh waves in ocean sites and their influence parameters; [海洋场地Rayleigh波传播特性及其影响因素分析]](https://doi.org/10.16339/j.cnki.hdxbzkb.2023069)*. Hunan Daxue Xuebao/Journal of Hunan University Natural Sciences, 50(5), 191–203.
+[31] Meng Xiao†, Jie Cui\*, Ya-Dong Li, **Yi Shan**, Xing Wang (2023). *[Propagation and attenuation characteristics of Rayleigh waves in the irregular bottom of the ocean in porous half-spaces](https://doi.org/10.1080/17455030.2021.1873456)*. Waves in Random and Complex Media, 33(1), 27–48.
 
-[30] Shuyang Guo, Jie Cui, **Yi Shan**\*, Yadong Li, Kelin Chen, Kezheng Yang (2023). *[Experimental study on liquefaction characteristics of coral gravelly soils with different particle size distributions](https://doi.org/10.3390/jmse11071356)*. Journal of Marine Science and Engineering, 11(7), 1356.
+[30] Meng Xiao†, Jie Cui, Yadong Li, Jie Jiang, **Yi Shan**, Duhee Park (2023). *[Analysis on propagation characteristics of Rayleigh waves in ocean sites and their influence parameters; [海洋场地Rayleigh波传播特性及其影响因素分析]](https://doi.org/10.16339/j.cnki.hdxbzkb.2023069)*. Hunan Daxue Xuebao/Journal of Hunan University Natural Sciences, 50(5), 191–203.
 
-[29] Wenbo Wang†, Jie Cui, **Yi Shan**\*, Yadong Li, Zhenkun Hou (2023). *[Numerical analysis of slurry flow in pile-end grouting of the drilling with prestressed concrete pipes](https://doi.org/10.1002/suco.202200906)*. Structural Concrete, 24(6), 7237–7248.
+[29] Shuyang Guo, Jie Cui, **Yi Shan**\*, Yadong Li, Kelin Chen, Kezheng Yang (2023). *[Experimental study on liquefaction characteristics of coral gravelly soils with different particle size distributions](https://doi.org/10.3390/jmse11071356)*. Journal of Marine Science and Engineering, 11(7), 1356.
 
-[28] Yadong Li, Jinwen Zhou, **Yi Shan**\*, Jie Cui, Lixin Wei (2023). *[Seismic response analysis of immersed tunnels considering backfill materials of foundation under incidence of P waves; [P 波入射下考虑基槽回填材料的沉管隧道抗震分析]](https://doi.org/10.11779/CJGE20220249)*. Yantu Gongcheng Xuebao/Chinese Journal of Geotechnical Engineering, 45(6), 1190–1199.
+[28] Wenbo Wang†, Jie Cui, **Yi Shan**\*, Yadong Li, Zhenkun Hou (2023). *[Numerical analysis of slurry flow in pile-end grouting of the drilling with prestressed concrete pipes](https://doi.org/10.1002/suco.202200906)*. Structural Concrete, 24(6), 7237–7248.
 
-[27] Ziye Liufu†, Jie Yuan, **Yi Shan**\*, Jie Cui, Huawei Tong, Jitong Zhao (2023). *[Effect of particle size and gradation on compressive strength of MICP-treated calcareous sand](https://doi.org/10.1016/j.apor.2023.103723)*. Applied Ocean Research, 140, 103723.
+[27] Yadong Li, Jinwen Zhou, **Yi Shan**\*, Jie Cui, Lixin Wei (2023). *[Seismic response analysis of immersed tunnels considering backfill materials of foundation under incidence of P waves; [P 波入射下考虑基槽回填材料的沉管隧道抗震分析]](https://doi.org/10.11779/CJGE20220249)*. Yantu Gongcheng Xuebao/Chinese Journal of Geotechnical Engineering, 45(6), 1190–1199.
+
+[26] Ziye Liufu†, Jie Yuan, **Yi Shan**\*, Jie Cui, Huawei Tong, Jitong Zhao (2023). *[Effect of particle size and gradation on compressive strength of MICP-treated calcareous sand](https://doi.org/10.1016/j.apor.2023.103723)*. Applied Ocean Research, 140, 103723.
 
 
 ### 2022
 
-[26] Junguang Huang, Peiyan Fan, **Yi Shan**, Weike Li, Lei Li (2022). *[Unsaturated properties of granite residual soil and slope stability analysis; 花岗岩残积土非饱和特性及其边坡稳定性研究](https://www.buildingstructure.cn/)*. Building Structure, 52(24).
+[25] Junguang Huang, Peiyan Fan, **Yi Shan**, Weike Li, Lei Li (2022). *[Unsaturated properties of granite residual soil and slope stability analysis; 花岗岩残积土非饱和特性及其边坡稳定性研究](https://www.buildingstructure.cn/)*. Building Structure, 52(24).
 
-[25] Wei Li, Shuzhuo Liu, **Yi Shan**, Weixiang Sun (2022). *[Effects of water content on the rheological behavior and rheological parameters of marine clay; 不同含水率对海相黏土流变特性和流变参数的影响](https://shdx.cbpt.cnki.net/portal)*. Journal of Guangdong Ocean University, 42(2), 120–125.
+[24] Wei Li, Shuzhuo Liu, **Yi Shan**, Weixiang Sun (2022). *[Effects of water content on the rheological behavior and rheological parameters of marine clay; 不同含水率对海相黏土流变特性和流变参数的影响](https://shdx.cbpt.cnki.net/portal)*. Journal of Guangdong Ocean University, 42(2), 120–125.
 
-[24] Shuyang Guo, Jie Cui, Yang Wu, **Yi Shan**, Yukio Nakata (2023). *[Dynamic triaxial experimental study on the liquefaction characteristics of saturated coral sand; 饱和珊瑚砂液化特性动三轴试验研究](https://coaa.istic.ac.cn/openjournal/periodical/xbdzxb?activeIssue=001&activeYear=2024&prePage=1)*. China Earthquake Engineering Journal, 45(6), 84–94.
 
 [23] Chenglong Jiao, Fujun Niu\*, Peifeng He, Lu Ren, Jing Luo, **Yi Shan** (2022). *[Deformation and volumetric change in a typical retrogressive thaw slump in permafrost regions of the central Tibetan Plateau, China](https://doi.org/10.3390/rs14215592)*. Remote Sensing, 14(21), 5592.
 
