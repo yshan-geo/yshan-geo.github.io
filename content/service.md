@@ -17,6 +17,16 @@ sections:
         - Early Career Editorial Board Member, Journal of Geomechanics and Measurements
         - Early Career Editorial Board Member, Urban Resilience and Earthquake Engineering
 
+        ## Professional service
+
+        - Member, American Society of Civil Engineers (M.ASCE)
+        - Member, International Society for Soil Mechanics and Geotechnical Engineering (ISSMGE)
+        - Member, Youth Committee of the Chinese Society of Civil Engineering
+        - Member, Geotechnical Disaster Prevention and Mitigation Committee, Chinese Seismological Society
+        - Member, Youth Committee of the Guangdong Society of Rock and Soil Mechanics and Engineering
+        - Proposal reviewer, National Natural Science Foundation of China
+        - Proposal reviewer, Natural Science Foundation of Guangdong Province
+
         ## Journals reviewed
 
         - Acta Geotechnica
