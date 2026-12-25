@@ -7,22 +7,22 @@ banner:
   image: ''
 ---
 
-\* Corresponding author. † Student supervised by **Yi Shan**. ‡ Student first author supervised by another advisor.
+\* Corresponding author. † Student supervised by **Yi Shan**.
 
 ## Journal Articles
 
 ### 2027
 
-[76] **Yi Shan**\*, Wei Zhang, Yangze Ping, Jie Yuan, Jie Cui, Rui Wang (2027). *[Evolution of initial shear modulus in clayey sand: Macro- and micromechanical insights](https://doi.org/10.1016/j.compgeo.2026.108858)*. Computers and Geotechnics, 204, 108858.
+[76] **Yi Shan**, Wei Zhang, Yangze Ping, Jie Yuan, Jie Cui, Rui Wang (2027). *[Evolution of initial shear modulus in clayey sand: Macro- and micromechanical insights](https://doi.org/10.1016/j.compgeo.2026.108858)*. Computers and Geotechnics, 204, 108858.
 
 [75] Yadong Li, Pengfei Zheng, Zefu Li, Junyi Li, Jie Cui, **Yi Shan**\* (2027). *[Mechanical performance and failure-mitigation mechanism of a steel–rubber–aluminium-alloy-bar functional lining segment for fault-crossing shield tunnels](https://doi.org/10.1016/j.tws.2026.115855)*. Thin-Walled Structures, 232, 115855.
 
-[74] **Yi Shan**\*, Zhaoqiang Chen, Chunshan Yang, Yadong Li, Jie Cui, Rui Wang (2027). *[Energy-based assessment of liquefaction and reliquefaction resistance of gravel–clay mixtures in transportation fills](https://doi.org/10.1016/j.trgeo.2026.102540)*. Transportation Geotechnics, 68, 102540.
+[74] **Yi Shan**, Zhaoqiang Chen, Chunshan Yang, Yadong Li, Jie Cui, Rui Wang (2027). *[Energy-based assessment of liquefaction and reliquefaction resistance of gravel–clay mixtures in transportation fills](https://doi.org/10.1016/j.trgeo.2026.102540)*. Transportation Geotechnics, 68, 102540.
 
 
 ### 2026
 
-[73] Lu Xu, Jingyu Zhang, Yunpeng Yue, Yujing Zhou, **Yi Shan**, Marco Donà, Andrea Giordano (2026). *[Lightweight embedded detection system for historic wooden architecture using an improved YOLOv8 model](https://www.tandfonline.com/doi/full/10.1080/13467581.2026.2709301)*. Journal of Asian Architecture and Building Engineering, published online 27 July 2026.
+[73] Lu Xu, Jingyu Zhang, Yunpeng Yue\*, Yujing Zhou, **Yi Shan**, Marco Donà, Andrea Giordano (2026). *[Lightweight embedded detection system for historic wooden architecture using an improved YOLOv8 model](https://www.tandfonline.com/doi/full/10.1080/13467581.2026.2709301)*. Journal of Asian Architecture and Building Engineering, published online 27 July 2026.
 
 [72] Yangpan Fu†, Huawei Tong, Jie Yuan\*, Jie Cui, **Yi Shan**\* (2026). *[Prediction of interparticle parameters of MICP-treated calcareous sand based on the CNN-BiLSTM-attention and XGBoost hybrid models](https://doi.org/10.1016/j.jrmge.2025.10.001)*. Journal of Rock Mechanics and Geotechnical Engineering, 18(12), 9546–9561.
 
@@ -210,7 +210,7 @@ banner:
 
 ### 2025
 
-[5] Qiming Chen‡, Chao Zhang, Zhiming He, **Yi Shan**, Zhenqin Huang, Ziyang Liu (2025). *[A seismic analysis approach for subway stations considering rainfall infiltration](https://doi.org/10.1007/978-981-96-4698-2_82)*. Lecture Notes in Civil Engineering, 599, 854–863.
+[5] Qiming Chen, Chao Zhang, Zhiming He, **Yi Shan**, Zhenqin Huang, Ziyang Liu (2025). *[A seismic analysis approach for subway stations considering rainfall infiltration](https://doi.org/10.1007/978-981-96-4698-2_82)*. Lecture Notes in Civil Engineering, 599, 854–863.
 
 
 ### 2024
