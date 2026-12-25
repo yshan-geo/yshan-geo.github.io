@@ -47,7 +47,7 @@ banner:
 
 ### 2025
 
-[66] 彭敏艺, 袁杰, **单毅**, 童华炜, 崔杰 (2025). *[岩溶区嵌岩桩桩端承载力影响因素室内缩尺模型试验及数值模拟分析](https://doi.org/10.19731/j.gdtmyjz.2025.03.011)*. 广东土木与建筑, 32(3).
+[66] Minyi Peng, Jie Yuan, **Yi Shan**, Huawei Tong, Jie Cui (2025). *[Laboratory-scale model tests and numerical analysis of factors influencing the end-bearing capacity of rock-socketed piles in karst areas; 岩溶区嵌岩桩桩端承载力影响因素室内缩尺模型试验及数值模拟分析](https://doi.org/10.19731/j.gdtmyjz.2025.03.011)*. Guangdong Architecture and Civil Engineering, 32(3).
 
 [65] Hongyu Chen†, Jie Cui, Yadong Li\*, Zhiyong Ouyang, Xiangyun Huang, **Yi Shan** (2025). *[Seismic response analysis of buried pipelines with varying stiffness by shaking table tests](https://link.springer.com/article/10.1007/s11803-025-2322-8)*. Earthquake Engineering and Engineering Vibration, 24(2), 583–594.
 
@@ -137,11 +137,11 @@ banner:
 
 ### 2022
 
-[26] 黄俊光, 范培彦, **单毅**, 李伟科, 李磊 (2022). *[花岗岩残积土非饱和特性及其边坡稳定性研究](https://www.buildingstructure.cn/)*. 建筑结构, 52(24).
+[26] Junguang Huang, Peiyan Fan, **Yi Shan**, Weike Li, Lei Li (2022). *[Unsaturated properties of granite residual soil and slope stability analysis; 花岗岩残积土非饱和特性及其边坡稳定性研究](https://www.buildingstructure.cn/)*. Building Structure, 52(24).
 
-[25] 李伟, 刘叔灼, **单毅**, 孙尉翔 (2022). *[不同含水率对海相黏土流变特性和流变参数的影响](https://shdx.cbpt.cnki.net/portal)*. 广东海洋大学学报, 42(2), 120–125.
+[25] Wei Li, Shuzhuo Liu, **Yi Shan**, Weixiang Sun (2022). *[Effects of water content on the rheological behavior and rheological parameters of marine clay; 不同含水率对海相黏土流变特性和流变参数的影响](https://shdx.cbpt.cnki.net/portal)*. Journal of Guangdong Ocean University, 42(2), 120–125.
 
-[24] 郭舒洋, 崔杰, 吴杨, **单毅**, Yukio Nakata (2023). *[饱和珊瑚砂液化特性动三轴试验研究](https://coaa.istic.ac.cn/openjournal/periodical/xbdzxb?activeIssue=001&activeYear=2024&prePage=1)*. 地震工程学报, 45(6).
+[24] Shuyang Guo, Jie Cui, Yang Wu, **Yi Shan**, Yukio Nakata (2023). *[Dynamic triaxial experimental study on the liquefaction characteristics of saturated coral sand; 饱和珊瑚砂液化特性动三轴试验研究](https://coaa.istic.ac.cn/openjournal/periodical/xbdzxb?activeIssue=001&activeYear=2024&prePage=1)*. China Earthquake Engineering Journal, 45(6), 84–94.
 
 [23] Chenglong Jiao, Fujun Niu\*, Peifeng He, Lu Ren, Jing Luo, **Yi Shan** (2022). *[Deformation and volumetric change in a typical retrogressive thaw slump in permafrost regions of the central Tibetan Plateau, China](https://doi.org/10.3390/rs14215592)*. Remote Sensing, 14(21), 5592.
 
