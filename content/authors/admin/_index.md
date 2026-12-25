@@ -111,8 +111,8 @@ work:
 
 ### Work Experience
 
-- **Postdoctoral fellow**, School of Architecture, South China University of Technology (2018–2020)
-- **Postdoctoral fellow**, School of Civil Engineering, Guangzhou University (2020–2022)
-- **Visiting fellow**, Department of Geosciences, University of Padova, Italy (2021–2022)
 - **Visiting scholar**, Department of Hydraulic Engineering, School of Civil and Hydraulic Engineering, Tsinghua University (March–August 2026)
-- **Associate Professor**, School of Civil Engineering and Transportation, Guangzhou University (2023–present)
+- **Associate Professor**, School of Civil Engineering and Transportation, Guangzhou University (January 2023–present)
+- **Visiting fellow**, Department of Geosciences, University of Padova, Italy (August 2021–July 2022)
+- **Postdoctoral fellow**, School of Civil Engineering, Guangzhou University (August 2020–December 2022)
+- **Postdoctoral fellow**, School of Architecture, South China University of Technology (April 2018–July 2020)
