@@ -8,14 +8,14 @@ sections:
       text: |-
         ## Principal investigator
 
-        - National Natural Science Foundation of China, General Program (2025–2028). Mechanism of enzyme-induced calcium carbonate precipitation for liquefaction resistance reinforcement and seismic stability evaluation in saturated cohesive sand.
-        - Natural Science Foundation of Guangdong Province (2025–2027). Seismic response mechanism and seismic resilience assessment of immersed tunnels in silty backfill sites.
-        - Key Laboratory of the Ministry of Emergency Management (2025–2027). Dynamic properties and mesoscopic mechanisms of EICP-treated clayey sand considering transitional scale effects.
-        - National Natural Science Foundation of China, Young Scientists Fund (2021–2023). Transitional failure mode and micromechanism of low-plasticity fine-grained soil under cyclic loading.
-        - Natural Science Foundation of Guangdong Province (2023–2025). Multiscale coupling experiment and mechanism study on oscillatory shear rheological properties of marine sedimentary soils.
-        - Chinese Postdoctoral Science Foundation (2020–2022). Multiscale dynamic characteristics and transitional failure mechanism of low-plasticity fine-grained soil under cyclic loading.
-        - International Training Program for Young Outstanding Scientific Research Talents in Guangdong Province (2021–2022).
-        - State Key Laboratory of Subtropical Building Science Open Fund (2019–2020). Dynamic characteristics of marine fine-grained soils from estuarine deltas in Guangdong.
+        - National Natural Science Foundation of China, General Program. Mechanism of enzyme-induced calcium carbonate precipitation for liquefaction resistance reinforcement and seismic stability evaluation in saturated cohesive sand.
+        - Natural Science Foundation of Guangdong Province. Seismic response mechanism and seismic resilience assessment of immersed tunnels in silty backfill sites.
+        - Key Laboratory of the Ministry of Emergency Management. Dynamic properties and mesoscopic mechanisms of EICP-treated clayey sand considering transitional scale effects.
+        - National Natural Science Foundation of China, Young Scientists Fund. Transitional failure mode and micromechanism of low-plasticity fine-grained soil under cyclic loading.
+        - Natural Science Foundation of Guangdong Province. Multiscale coupling experiment and mechanism study on oscillatory shear rheological properties of marine sedimentary soils.
+        - Chinese Postdoctoral Science Foundation. Multiscale dynamic characteristics and transitional failure mechanism of low-plasticity fine-grained soil under cyclic loading.
+        - International Training Program for Young Outstanding Scientific Research Talents in Guangdong Province.
+        - State Key Laboratory of Subtropical Building Science Open Fund. Dynamic characteristics of marine fine-grained soils from estuarine deltas in Guangdong.
 
         ## Key member
 
