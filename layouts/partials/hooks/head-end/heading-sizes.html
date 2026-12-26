@@ -24,6 +24,17 @@
   line-height: 1.4;
 }
 @media (max-width: 639px) {
+  .page-body main > h1 + .mt-4.mb-16 { margin-block: .5rem 1rem; }
+  .page-body .blox-markdown { padding-block: 2rem !important; }
+  .page-body .blox-markdown > .gap-3 { gap: 1rem; }
+  .page-body .blox-markdown .text-3xl { margin-bottom: 0; }
+  .page-body .prose :is(p, ul, ol) { margin-block: .75rem; }
+  .page-body .prose h1 { margin-bottom: 1rem; }
+  .page-body .prose h2 { margin-block: 1.5rem .625rem; }
+  .page-body .prose :is(h3, h4) { margin-block: 1.25rem .5rem; }
+  .page-body .prose > :first-child { margin-top: 0; }
+  .page-body .prose :is(h1, h2, h3, h4) + :is(p, ul, ol, h3, h4) { margin-top: 0; }
+  .page-body article.prose:has(> #journal-articles) p { line-height: 1.6; }
   .page-body .resume-biography,
   .page-body .blox-markdown > .px-6,
   .page-body article > main.px-6 {
@@ -41,6 +52,8 @@
   }
 }
 </style>
+
+
 
 
 
