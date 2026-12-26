@@ -95,7 +95,7 @@ banner:
 
 ### 2024
 
-[44] **Yi Shan**, Zhentong Huang, Jie Cui\*, Jie Yuan, Yadong Li, Zhipeng Su (2024). *[Effect of fine content on cyclic strength development of sand-clay mixtures under cyclic loading: a process evaluation using energy method](https://doi.org/10.1061/ijgnai.gmeng-9502)*. International Journal of Geomechanics, 24(11), 04024261.
+[44] **Yi Shan**, Zhentong Huang, Jie Cui\*, Jie Yuan, Yadong Li, Zhipeng Su (2024). *[Effect of Fines Content on Cyclic Strength Development of Sand–Clay Mixtures under Cyclic Loading: A Process Evaluation Using Energy Methods](https://doi.org/10.1061/ijgnai.gmeng-9502)*. International Journal of Geomechanics, 24(11), 04024261.
 
 [43] Jianfeng Li†, **Yi Shan**\*, Pengpeng Ni, Jie Cui, Yadong Li, Jinwen Zhou (2024). *[Mechanics, durability, and microstructure analysis of marine soil stabilized by an eco-friendly calcium carbide residue-activated coal gangue geopolymer](https://doi.org/10.1016/j.cscm.2023.e02687)*. Case Studies in Construction Materials, 20, e02687.
 
