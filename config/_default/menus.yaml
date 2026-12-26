@@ -6,7 +6,7 @@ main:
     url: /people/
     weight: 15
   - name: Research
-    url: /#research
+    url: /research/
     weight: 20
   - name: Publication
     url: /publication/
