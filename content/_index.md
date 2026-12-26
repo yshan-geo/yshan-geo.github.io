@@ -2,6 +2,7 @@
 # Leave the homepage title empty to use the site title
 title: ""
 date: 2022-10-24
+summary: 单毅（Yi Shan），广州大学土木与交通工程学院副研究员。Yi Shan-Geo 个人学术主页，收录研究方向、论文、科研项目和教学资源。
 type: landing
 
 design:
