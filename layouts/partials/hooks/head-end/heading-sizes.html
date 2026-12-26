@@ -23,5 +23,15 @@
   font-size: clamp(1.125rem, 1rem + .45vw, 1.3125rem);
   line-height: 1.4;
 }
+@media (max-width: 639px) {
+  .page-body article.prose:has(> #journal-articles) {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    padding-inline: 1rem;
+    overflow-wrap: anywhere;
+  }
+}
 </style>
+
 
